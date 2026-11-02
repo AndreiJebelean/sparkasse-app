@@ -113,8 +113,103 @@ export default function SparkasseApp() {
 
   // Chronologically ordered transactions extracted from the uploaded images stored in state
   const initialTransactions = [
-      {
-      
+     {
+      id: 'tx-56',
+      date: '30.10.2026',
+      name: 'AMAZON EU S.A R.L., NIEDERLASSUNG...',
+      shortName: 'AMAZON EU S.A R.L., NIEDERLASSUNG',
+      reference: '302-0328883-2745945 Amazon.de 5DG65BYH65TWO7X9',
+      amountNum: -18.99,
+      amountStr: '-18,99 €',
+      isPositive: false,
+      accountSource: 'Girokonto XTENSION über 18',
+      postingDate: '30.10.2026',
+      valueDate: '30.10.2026',
+      iban: 'DE33 1234 5678 9012 3456',
+      bic: 'AMZNDE33XXX',
+      category: 'Shopping'
+    },
+      { 
+      id: 'tx-59',
+      date: '30.10.2026',
+      name: 'Entgeltabrechnung',
+      shortName: 'SB-NACHZAHLUNG REC BISCHOFSWIESEN GA 2235',
+      reference: 'SB-NACHZAHLUNG REC BISCHOFSWIESEN GA 2235 / 31.08.26 08.20.150020508149 / 2812 /0 / 0',
+      amountNum: -4.50,
+      amountStr: '-4,50 €',
+      isPositive: false,
+      accountSource: 'Girokonto XTENSION über 18',
+      postingDate: '30.10.2026',
+      valueDate: '30.10.2026',
+      iban: 'DE22 7105 0000 0020 3053 48',
+      bic: 'BYLADEM1BGL',
+      category: 'Unassigned'
+    },
+     {
+      id: 'tx-57',
+      date: '29.10.2026',
+      name: 'BK TS BErchtesgaden // Berchtesgaden/DE',
+      shortName: '',
+      reference: '2026-09-01T07:24 Debitk.0 2028-12',
+      amountNum: -77.25,
+      amountStr: '-77,25 €',
+      isPositive: false,
+      accountSource: 'Girokonto XTENSION über 18',
+      postingDate: '29.10.2026',
+      valueDate: '29.10.2026',
+      iban: 'DE53 3005 0000 0055 0000 61',
+      bic: 'WELADEDDXXX',
+      category: 'Unassigned'
+    },
+    {
+      id: 'tx-55',
+      date: '27.10.2026',
+      name: 'AMAZON EU S.A R.L., NIEDERLASSUNG...',
+      shortName: 'AMAZON EU S.A R.L., NIEDERLASSUNG',
+      reference: '302-0328883-2745945 Amazon.de 5DG65BYH65TWO7X9',
+      amountNum: -7.99,
+      amountStr: '-7,99 €',
+      isPositive: false,
+      accountSource: 'Girokonto XTENSION über 18',
+      postingDate: '27.10.2026',
+      valueDate: '27.10.2026',
+      iban: 'DE33 1234 5678 9012 3456',
+      bic: 'AMZNDE33XXX',
+      category: 'Shopping'
+    },
+     {
+      id: 'tx-61',
+      date: '23.10.2026',
+      name: 'Sony DADC Europe GmbH',
+      shortName: 'Sony DADC',
+      reference: 'LOHN 09.26',
+      amountNum: 2805.00,
+      amountStr: '2805,00 €',
+      isPositive: true,
+      accountSource: 'Girokonto AUSTRIA GmbH',
+      postingDate: '23.10.2026',
+      valueDate: '23.10.2026',
+      iban: 'AT61 1904 3002 3456 7891',
+      bic: 'ERSTEATWXXX',
+      category: 'Income'
+    },
+     {
+      id: 'tx-54',
+      date: '20.10.2026',
+      name: 'Höffler Berchtesgaden GmbH / Berchtesgaden/DE',
+      shortName: '',
+      reference: '2026-20-10T09:36 Debitk.0 2028-12',
+      amountNum: -167.61,
+      amountStr: '-167,61 €',
+      isPositive: false,
+      accountSource: 'Girokonto XTENSION über 18',
+      postingDate: '20.10.2026',
+      valueDate: '20.10.2026',
+      iban: 'DE33 3005 0000 0001 1397 16',
+      bic: 'WELADEDDXXX',
+      category: 'Zahlung'
+    },
+    {
       id: 'tx-53',
       date: '20.10.2026',
       name: 'AMAZON EU S.A R.L., NIEDERLASSUNG...',
@@ -147,6 +242,22 @@ export default function SparkasseApp() {
       category: 'Unassigned'
     },
      {
+      id: 'tx-62',
+      date: '15.10.2026',
+      name: 'BK TS BErchtesgaden // Berchtesgaden/DE',
+      shortName: '',
+      reference: '2026-09-01T07:24 Debitk.0 2028-12',
+      amountNum: -35.42,
+      amountStr: '-35,42 €',
+      isPositive: false,
+      accountSource: 'Girokonto XTENSION über 18',
+      postingDate: '15.10.2026',
+      valueDate: '15.10.2026',
+      iban: 'DE53 3005 0000 0055 0000 61',
+      bic: 'WELADEDDXXX',
+      category: 'Unassigned'
+    },
+     {
       id: 'tx-51',
       date: '13.10.2026',
       name: 'ROMPETROL DWSRC124 C1/DUMBRAVITA DJ.6911 KM 7 + 142/DUMBRAVITA/RO/2',
@@ -161,6 +272,22 @@ export default function SparkasseApp() {
       iban: 'DE92 5005 0000 0959 5611 43',
       bic: 'ATBKATWWXXX',
       category: 'Fuel'
+    },
+      {
+      id: 'tx-66',
+      date: '12.10.2026',
+      name: 'OTTO Payments GmbH',
+      shortName: 'OTTO Payments GmbH',
+      reference: 'Deine Bestellung vom 29.11.25. Rechnung R-DE-340596305-2025-31019724. Rate 9 von 12. CAB-RKP-KZB-FX2 - OTTO Payments GmbH',
+      amountNum: -74.99,
+      amountStr: '-74,99 €',
+      isPositive: false,
+      accountSource: 'Girokonto XTENSION über 18',
+      postingDate: '12.10.2026',
+      valueDate: '12.10.2026',
+      iban: 'DE12 3456 7890 1234 5678',
+      bic: 'OTTODEM1XXX',
+      category: 'Shopping'
     },
     {
       id: 'tx-50',
@@ -257,6 +384,22 @@ export default function SparkasseApp() {
       iban: 'LU35 0001 1223 3445 5667',
       bic: 'PYPLXXXXLUX',
       category: 'Shopping'
+    },
+    { 
+      id: 'tx-58',
+      date: '30.09.2026',
+      name: 'Entgeltabrechnung',
+      shortName: 'SB-NACHZAHLUNG REC BISCHOFSWIESEN GA 2235',
+      reference: 'SB-NACHZAHLUNG REC BISCHOFSWIESEN GA 2235 / 31.08.26 08.20.150020508149 / 2812 /0 / 0',
+      amountNum: -4.50,
+      amountStr: '-4,50 €',
+      isPositive: false,
+      accountSource: 'Girokonto XTENSION über 18',
+      postingDate: '30.09.2026',
+      valueDate: '30.09.2026',
+      iban: 'DE22 7105 0000 0020 3053 48',
+      bic: 'BYLADEM1BGL',
+      category: 'Unassigned'
     },
     {
       id: 'tx-45',
@@ -370,6 +513,22 @@ export default function SparkasseApp() {
       iban: 'AT44 1234 5678 9012 3456',
       bic: 'ATBKATWWXXX',
       category: 'Fuel'
+    },
+     {
+      id: 'tx-60',
+      date: '22.09.2026',
+      name: 'Sony DADC Europe GmbH',
+      shortName: 'Sony DADC',
+      reference: 'LOHN 08.26',
+      amountNum: 2805.00,
+      amountStr: '2805,00 €',
+      isPositive: true,
+      accountSource: 'Girokonto AUSTRIA GmbH',
+      postingDate: '22.09.2026',
+      valueDate: '22.09.2026',
+      iban: 'AT61 1904 3002 3456 7891',
+      bic: 'ERSTEATWXXX',
+      category: 'Income'
     },
     {
       id: 'tx-39',
